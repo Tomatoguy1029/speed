@@ -2,7 +2,14 @@
 
 敵の大群に高速移動で立ち向かい、一気に吹き飛ばして圧倒する、宇宙が舞台の2D見下ろしサバイバーゲーム。開発名は SPEED。
 
-[企画書](docs/treatment.md) ／ [ブラウザ版デモ](https://speed-nine-kappa.vercel.app/)
+## リンク
+
+| 項目 | リンク |
+|---|---|
+| ブラウザ版デモ（公開版） | [speed-nine-kappa.vercel.app](https://speed-nine-kappa.vercel.app/) |
+| ブラウザ版デモ（ローカル） | [127.0.0.1:8766](http://127.0.0.1:8766/) |
+| デモの操作と実験の進め方 | [demo/README.md](demo/README.md) |
+| 企画書 | [docs/treatment.md](docs/treatment.md) |
 
 ## 資料
 
@@ -50,22 +57,20 @@
 
 ### 起動
 
-1. Godot 4.7.2 で [speed/project.godot](speed/project.godot) を起動
+1. Godot 4.7.2 で `speed/project.godot` を起動
 2. ツールバー右側が `C++: 最新` になるまで待機（C++ライブラリと実行用データは自動取得・生成）
 3. **F5 → ゲームスタート → ステージ選択**
 
 - 全ステージの表示：ステージ選択の「デバッグ全開放」（エディターからの実行時）
-- C++の手元ビルド、生成コマンド、配布用ビルド：[開発環境・ビルド・配布](docs/dev/build.md)
+- C++の手元ビルド、生成コマンド、配布用ビルド：資料の「開発環境・ビルド・配布」
 
 ### 制作ツール
 
 - 入口：メニューバーの **プロジェクト → ツール → SPEED**
-- 一覧と操作：[制作ツール一覧](docs/dev/tools/index.md)
+- 一覧と操作：資料の「制作ツール一覧」
 
 ## ブラウザ版デモ
 
-- 公開版：[speed-nine-kappa.vercel.app](https://speed-nine-kappa.vercel.app/)
-- 操作と実験の進め方：[demo/README.md](demo/README.md)
 - 公開：demo または公開設定の変更時に GitHub Actions で Vercel へデプロイ（`main` は公開版、ほかのブランチはプレビュー）
 
 ローカル実行（Node.js、Python 3）：
@@ -77,8 +82,6 @@ node demo/build.js
 ```bash
 python3 -m http.server 8766 --bind 127.0.0.1 --directory demo/dist
 ```
-
-表示先：[127.0.0.1:8766](http://127.0.0.1:8766/)
 
 ## 作業の決まり
 
